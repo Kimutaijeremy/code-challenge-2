@@ -2,35 +2,41 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Flatacuties</title>
-    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css"
+    <title>Flatacuties - Vote for the Cutest Animal!</title>
   </head>
   <body>
-    <header>
-      <h1> Flatacuties Dashboard </h1>
-    </header>
-    <section id="gallery"></section>
+    <h1>🐾 Flatacuties - Vote for the Cutest Animal! 🐾</h1>
 
-    <aside id="add-panel">
-      <h2>Add a New Animal</h2>
-      <form id="add-animal-form">
-        <input type="text" id="new-name" placeholder="Animal Name" required />
-        <input type="text" id="new-image" placeholder="Image URL" required />
-        <button type="submit">Add Animal</button>
-      </form>
-    </aside>
+    <div class="container">
+      <div class="section">
+        <h2>Animal Names</h2>
+        <ul id="animal-list">
+          <li style="text-align: center; padding: 20px">Loading animals...</li>
+        </ul>
+      </div>
 
-    <div id="modal" class="hidden">
-      <div id="modal-content">
-        <span id="close-btn">&times;</span>
-        <h2 id="modal-name"></h2>
-        <img id="modal-image" src="" alt="" />
-        <p>Votes: <span id="modal-votes">0</span></p>
-        <button id="vote-btn">Vote</button>
-        <button id="reset-btn">Reset Votes</button>
+      <div class="section">
+        <div id="animal-details">
+          <h2>Animal Details</h2>
+          <p>Click on an animal name to see its details</p>
+          <h3 id="animal-name"></h3>
+          <img id="animal-image" src="" alt="" style="display: none" />
+          <div class="votes-display">
+            Votes: <span id="animal-votes">0</span>
+          </div>
+          <button id="vote-btn">Vote</button>
+          <button id="reset-btn">Reset Votes</button>
+        </div>
       </div>
     </div>
 
-    <script src="script.js"></script>
+    <form id="add-animal-form">
+      <h2>Add New Animal (Bonus Feature)</h2>
+      <input name="name" type="text" placeholder="Enter animal name" required />
+      <input name="image" type="url" placeholder="Enter image URL" required />
+      <button type="submit">Add Animal</button>
+    </form>
   </body>
 </html>
